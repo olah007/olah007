@@ -16,17 +16,9 @@ Software Engineer - C# .NET | Java | JavaScript | NAV
 - Cross-cutting concerns: Logging, global Exception Handling, and Health Checks
 - React.js
 
-💬 Ask me about:
-- NAV C/AL
-- .NET 
-- API Integrations
-- SQL Server
-
-📫 Reach me:
-- Email: taofeeq.issa076@gmail.com
-
-⚡ Fun fact:
-- I enjoy turning complex business requirements into practical solutions
+💬 Ask me anything about: NAV C/AL, .NET, API Integrations, SQL Server
+📫 Reach me: taofeeq.issa076@gmail.com
+⚡ Fun fact: I enjoy turning complex business requirements into practical solutions
 
 ## Connect with me
 
