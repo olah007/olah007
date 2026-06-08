@@ -17,7 +17,9 @@ Software Engineer - C# .NET | Java | JavaScript | NAV
 - React.js
 
 💬 Ask me anything about: NAV C/AL, .NET, API Integrations, SQL Server
+
 📫 Reach me: taofeeq.issa076@gmail.com
+
 ⚡ Fun fact: I enjoy turning complex business requirements into practical solutions
 
 ## Connect with me
