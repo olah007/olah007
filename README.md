@@ -7,16 +7,17 @@ Software Engineer - C# .NET | Java | JavaScript | NAV
 ---
 
 🔭 Currently working on:
-- Microsoft Dynamics NAV
+
 - Microservices with ASP.NET Web API, Docker, RabbitMQ, MassTransit, gRPC
 - API Integrations
+- Microsoft Dynamics NAV
 
 🌱 Currently learning:
 - Java
 - Cross-cutting concerns: Logging, global Exception Handling, and Health Checks
 - React.js
 
-💬 Ask me anything about: NAV C/AL, .NET, API Integrations, SQL Server
+💬 Ask me anything about: .NET, API Integrations, SQL Server, NAV C/AL
 
 📫 Reach me: taofeeq.issa076@gmail.com
 
@@ -43,10 +44,6 @@ Software Engineer - C# .NET | Java | JavaScript | NAV
 ---
 
 ## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=olah007&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=olah007&layout=compact)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=olah007)
 
